@@ -1,8 +1,7 @@
 # Set up
  You should make sure that you have the arduino IDE on your computer. [Download](https://www.arduino.cc/en/Main/Software)
 
-
-![](https://imgur.com/B83BOut)
+!["Image of Schematic"](http://i65.tinypic.com/2j67doz.png)
 This is the schematic for the the circuit. 
 
 ## Placing the LED
@@ -15,7 +14,7 @@ When placing the push button make sure that both sides are getting the charge. T
 The Piezo buzzer is the most simple of the the three. You just have to connect the positive end to the pin of the arduino and the other is connected to ground.
 
 
-![](https://imgur.com/a/Y79X9)
+![TinkerCad ](http://i65.tinypic.com/2mq6pl5.png)
 In the end it should look like this 
 
 The next step is to use the code in this repository and place it in the Arduino IDE that you should of downloaded. Compile the code and make sure you see "Successfully Compiled" . Then upload the code onto the Arduino and it should run properly.
